@@ -16,7 +16,7 @@ async function addTask(e) {
         date: date
     };
 
-    await fetch("https://localhost:3000/tasks", {
+    await fetch("http://localhost:3000/tasks", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
@@ -32,7 +32,7 @@ async function addTask(e) {
 
 async function getData() {
 
-    let response = await fetch("https://localhost:3000/tasks");
+    let response = await fetch("http://localhost:3000/tasks");
 
     let data = await response.json();
 
@@ -86,7 +86,7 @@ async function getData() {
 
 async function deleteTask(id) {
 
-    await fetch(`https://localhost:3000/tasks/${id}`, {
+    await fetch(`http://localhost:3000/tasks/${id}`, {
         method: "DELETE"
     });
 
@@ -109,7 +109,7 @@ async function editTask(id) {
         date: newDate
     };
 
-    await fetch(`https://localhost:3000/tasks/${id}`, {
+    await fetch(`http://localhost:3000/tasks/${id}`, {
         method: "PUT",
         headers: {
             "Content-Type": "application/json"
