@@ -14,7 +14,7 @@ async function addTask(e) {
     let obj = {
         task: task,
         date: date
-    }
+    };
 
     await fetch("http://localhost:3000/tasks", {
         method: "POST",
@@ -50,7 +50,7 @@ async function getData() {
 
     `;
 
-    data.map((x) => {
+    data.forEach((x) => {
 
         table += `
 
@@ -58,7 +58,7 @@ async function getData() {
 
         <td>${x.task}</td>
 
-      <td>${x.date.split("-").reverse().join("-")}</td>
+      <td>${x.date ? x.date.split("-").reverse().join("-") : ""}</td>
 
         <td>
         <button class="btn edit"
@@ -107,7 +107,7 @@ async function editTask(id) {
     let obj = {
         task: newTask,
         date: newDate
-    }
+    };
 
     await fetch(`http://localhost:3000/tasks/${id}`, {
         method: "PUT",

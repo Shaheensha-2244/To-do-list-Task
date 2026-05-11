@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "task": "I want to go Bangalore",
+      "date": "2026-05-15",
+      "id": "4HgSjOqL3eU"
+    },
+    {
+      "task": "I want to go Kurnool @7pm",
+      "date": "2026-05-18",
+      "id": "BtIIDWBm994"
+    },
+    {
+      "task": "I want to eat Mango @5pm",
+      "date": "2026-05-06",
+      "id": "WUIKXPtxgas"
+    },
+    {
+      "task": "I want to go Room @6:00pm",
+      "date": "2026-05-11",
+      "id": "YppD0J_MvC8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
